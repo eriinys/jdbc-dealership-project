@@ -1,3 +1,5 @@
+package model;
+
 public class SalesContract extends Contract {
     private final double salesTaxAmt;
     private final double recordingFee;
